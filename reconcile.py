@@ -6,6 +6,8 @@ Run:  python3 reconcile.py
 """
 import json
 
+import utils.transport
+import utils.session
 total = 0.0
 count = 0
 
